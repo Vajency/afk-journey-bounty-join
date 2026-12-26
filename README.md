@@ -10,17 +10,6 @@ Standalone app. No other project's code and no other game's logic is in here.
 - Android 8.0 or newer (`minSdk 26`), built for landscape play
 - Kotlin, OpenCV template matching, MediaProjection screen capture, accessibility taps, floating panel
 
-## Build
-
-**Android Studio** (easiest): open this folder, let it sync, then *Build > Build App Bundle(s) / APK(s) > Build APK(s)*.
-The APK lands in `app/build/outputs/apk/debug/app-debug.apk`.
-
-**Command line** (needs JDK 17, Gradle 8.9 and an Android SDK with platform 34):
-
-```
-gradle wrapper --gradle-version 8.9   # once, adds the gradlew scripts to the repo
-./gradlew assembleDebug              # debug APK
-./gradlew assembleRelease            # release APK, signed with the debug key
 ```
 
 OpenCV 4.10 comes from Maven Central by itself. There is no CI workflow in this repo on purpose: you build the
