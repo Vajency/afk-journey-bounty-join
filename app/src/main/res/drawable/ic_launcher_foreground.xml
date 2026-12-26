@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- the small orange button the app taps, with a tick -->
+    <path
+        android:fillColor="#FAB232"
+        android:pathData="M30,41 L78,41 A7,7 0 0 1 85,48 L85,60 A7,7 0 0 1 78,67 L30,67 A7,7 0 0 1 23,60 L23,48 A7,7 0 0 1 30,41 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,54 L49,60 L65,45"
+        android:strokeColor="#0A1328"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6" />
+</vector>
